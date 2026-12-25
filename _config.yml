@@ -1,0 +1,17 @@
+title: Fengyi
+email: aware-stays-strike@duck.com
+description: Hi, I'm Fengyi.
+baseurl: "/blog"
+url: "https://fengyitsai.github.io"
+author: "Fengyi Tsai"
+
+theme:
+  social:
+    github: fengyitsai
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - Rakefile
+  - README.md
+  - .gitignore
